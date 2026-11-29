@@ -1,0 +1,32 @@
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: 81px;
+    background-color: #09212A;
+    padding: 0px max(calc(50% - 720px), 160px) 0px max(calc(50% - 720px), 0px);
+    z-index: 100;
+}
+
+.nav-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 9px;
+    padding-left: 146px;
+    z-index: 101;  
+}
+
+.nav-bar > img {
+    height: 39px;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        justify-content: center;
+        align-items: center;
+    }
+}
