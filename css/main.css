@@ -13,3 +13,43 @@ body {
     align-items: center;
     background-color: #06171E;
 }
+
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: #06171E;
+    justify-content: center;
+    padding: 0px max(calc(50% - 585px), 135px) 0px max(calc(50% - 585px), 135px);
+}
+
+h1 {
+    font-family: Figtree;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 56px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding-top: 160px;
+    text-align: center;
+}
+
+.single-element {
+    width: 150px;
+    height: 150px;
+    opacity: 1;
+    border-radius: 16px;
+    border-width: 2px;
+    border: 2px solid #124658;
+}
+
+#thumbnails {
+    display: flex;
+    flex-direction: row;    
+    flex-wrap: wrap;
+    gap: 16px;
+    background-color: #06171E;
+    justify-content: space-between;
+    padding: 80px 0px 0px 0px;    
+}
+
