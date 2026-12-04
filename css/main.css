@@ -43,13 +43,18 @@ h1 {
     border: 2px solid #124658;
 }
 
+.single-element:hover {
+   cursor: pointer;
+}
+
 #thumbnails {
     display: flex;
     flex-direction: row;    
     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     gap: 16px;
     background-color: #06171E;
-    justify-content: space-between;
     padding: 80px 0px 0px 0px;    
 }
 

@@ -39,5 +39,14 @@ function render() {
 }
 
 function getSingleElementHTML(index) {
-    return `<img class="single-element" src="./assets/images/${imagePath[index]}" title="${titles[index]}" alt="${titles[index]}"/>`;
+    return `<img class="single-element" 
+                 src="./assets/images/${imagePath[index]}" 
+                 title="${titles[index]}" 
+                 alt="${titles[index]}"
+                 onClick="javascript:show(${index});"
+                 />`;
+}
+
+function show(index) {
+    alert(index);
 }
